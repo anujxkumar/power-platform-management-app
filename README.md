@@ -33,7 +33,7 @@ Architecture modelled on [Micke-K/IntuneManagement](https://github.com/Micke-K/I
 | [`Extensions/30-Dlp.ps1`](Extensions/30-Dlp.ps1) | DLP policies with scope and Business / Non-business / Blocked counts; impact preview with simulate-block; environment coverage | [Section 5](#5-using-the-views) |
 | [`docs/app-readme-original.md`](docs/app-readme-original.md) | Original build notes (v0.1.x) | — |
 
-Companion repo: [power-platform-governance-toolkit](https://github.com/kumarxanuj/power-platform-governance-toolkit) (module-free PowerShell reports and the script pack used by silent mode).
+Companion repo: [power-platform-governance-toolkit](https://github.com/anujxkumar/power-platform-governance-toolkit) (module-free PowerShell reports and the script pack used by silent mode).
 
 ---
 
@@ -41,7 +41,7 @@ Companion repo: [power-platform-governance-toolkit](https://github.com/kumarxanu
 A desktop tool for the daily questions an admin gets: *who owns this flow, which flows call this URL, what breaks if we block this connector?* It reads from Azure Resource Graph (`PowerPlatformResources`), the Power Platform admin APIs, Dataverse and Microsoft Graph, shows the results in filterable grids, and exports to CSV.
 
 **In scope:** inventory, owners/orphans, inactivity, flows with HTTP calls, DLP impact preview, one write action (turn off selected flows).
-**Out of scope:** changing DLP policies, deleting resources, scheduled reporting (use the [governance toolkit](https://github.com/kumarxanuj/power-platform-governance-toolkit)).
+**Out of scope:** changing DLP policies, deleting resources, scheduled reporting (use the [governance toolkit](https://github.com/anujxkumar/power-platform-governance-toolkit)).
 
 ## 2. Review / discovery
 | Check | How | Why it matters |
@@ -106,7 +106,7 @@ Settings and daily logs are in `%APPDATA%\PPManagement\`.
 4. Export the BLOCKED and MIXED rows and send them to the flow owners before the change.
 
 ## 6. Silent (scheduled) mode
-`-Silent` skips the window and runs `Scripts\Run-PPGovernance.ps1` from the [governance toolkit script pack](https://github.com/kumarxanuj/power-platform-governance-toolkit/tree/main/script-pack). Copy that folder next to the app as `Scripts\` first.
+`-Silent` skips the window and runs `Scripts\Run-PPGovernance.ps1` from the [governance toolkit script pack](https://github.com/anujxkumar/power-platform-governance-toolkit/tree/main/script-pack). Copy that folder next to the app as `Scripts\` first.
 ```powershell
 .\Start-PPManagement.ps1 -Silent -OutputRoot D:\PPReports -TenantId <tenant-guid> `
     -UsageCsv D:\Exports\Usage_Apps.csv, D:\Exports\Usage_Flows.csv
