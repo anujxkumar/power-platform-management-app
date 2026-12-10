@@ -3,6 +3,19 @@
 > **Use this when:** Power Platform admins want a day-to-day **GUI** for inventory, flows with HTTP calls, and DLP impact, instead of the CoE Starter Kit apps, and want it to run from a workstation with no server components.
 > **Platforms:** Windows, Windows PowerShell 5.1 (WPF), Microsoft.PowerApps.Administration.PowerShell, Az.Accounts, Az.ResourceGraph, Microsoft Graph · **Effort:** minutes to start · **Risk:** Low (read-only except one confirmed action)
 
+**At a glance**
+
+```mermaid
+flowchart LR
+  ADM["Admin"] --> APP["Management app<br/>GUI"]
+  APP --> INV["Inventory"]
+  APP --> HTTP["Flows with<br/>HTTP calls"]
+  APP --> DLP["DLP impact"]
+  INV --> DV["Dataverse tables"]
+  HTTP --> DV
+  DLP --> DV
+```
+
 Architecture modelled on [Micke-K/IntuneManagement](https://github.com/Micke-K/IntuneManagement) (MIT): a small core, a XAML window and **extensions** that each register a view.
 
 ## Contents
