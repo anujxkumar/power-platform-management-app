@@ -3,6 +3,13 @@
 > **Use this when:** Power Platform admins want a day-to-day **GUI** for inventory, flows with HTTP calls, and DLP impact, instead of the CoE Starter Kit apps, and want it to run from a workstation with no server components.
 > **Platforms:** Windows, Windows PowerShell 5.1 (WPF), Microsoft.PowerApps.Administration.PowerShell, Az.Accounts, Az.ResourceGraph, Microsoft Graph · **Effort:** minutes to start · **Risk:** Low (read-only except one confirmed action)
 
+> [!NOTE]
+> **In plain words:** A simple Windows app for the everyday admin questions: who owns this flow, which flows call this web address, what breaks if we block this connector? Click, filter and export to Excel. Nothing to install on a server.
+>
+> **Who it helps:** Power Platform admins who prefer clicking to scripting.  
+> **What you end up with:** Quick answers from your own PC. Almost everything is read-only.  
+> **Real-world size:** A few minutes to start.
+
 **At a glance**
 
 ```mermaid
