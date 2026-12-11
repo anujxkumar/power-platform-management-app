@@ -175,6 +175,14 @@ The tool changes nothing except flows you turn off. To undo that, turn the flow 
 
 ---
 
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Admin GUI for Power Platform governance (WPF + PowerShell)**: Read-only inventory app.
+- **Preview the impact of a DLP policy change**: DLP impact preview.
+- **List flows with HTTP calls and orphaned resources**: Reports.
+
 ## References
 - [PowerShell support for Power Apps (admin module)](https://learn.microsoft.com/power-platform/admin/powerapps-powershell)
 - [Power Platform inventory](https://learn.microsoft.com/power-platform/admin/power-platform-inventory)
